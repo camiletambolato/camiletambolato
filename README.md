@@ -9,7 +9,7 @@
   <table>
     <tr>
       <td align="center" valign="middle">
-        <img src="kitten.gif" alt="Gatinho pixel art" width="95" />
+        <img src="Kitten.gif" alt="Gatinho pixel art" width="95" />
       </td>
       <td align="center" valign="middle">
         <a href="https://git.io/typing-svg">
