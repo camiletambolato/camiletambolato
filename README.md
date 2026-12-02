@@ -5,10 +5,19 @@
   <h1>Camile Tambolato</h1>
   <p><sub>Desenvolvimento de Sistemas • Web & Back-end</sub></p>
 
-  <!-- Texto animado estilo terminal -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=22&pause=1000&color=F4A7BB&center=true&vCenter=true&width=435&lines=Hello+World!;system+online+-+welcome_" alt="Typing SVG" />
-  </a>
+  <!-- GIF à esquerda + texto animado à direita -->
+  <table>
+    <tr>
+      <td align="center" valign="middle">
+        <img src="./kitten.gif" alt="Gatinho pixel art" width="95" />
+      </td>
+      <td align="center" valign="middle">
+        <a href="https://git.io/typing-svg">
+          <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=22&pause=1000&color=F4A7BB&center=true&vCenter=true&width=380&lines=Hello+World!;system+online+-+welcome_" alt="Typing SVG" />
+        </a>
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
